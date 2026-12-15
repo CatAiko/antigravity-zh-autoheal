@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="100%">
+  <rect width="920" height="310" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Left Card: Original English -->
+  <g transform="translate(28, 26)">
+    <rect x="0" y="0" width="412" height="258" rx="12" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <rect x="16" y="14" width="110" height="22" rx="5" fill="#334155" />
+    <text x="71" y="29" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="11.5" fill="#CBD5E1">默认英文界面</text>
+
+    <!-- Mock Sidebar + Main -->
+    <rect x="16" y="48" width="120" height="194" rx="8" fill="#0F172A" />
+    <text x="30" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#94A3B8">New Conversation</text>
+    <text x="30" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#64748B">Workspaces</text>
+    <text x="30" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#64748B">Rules &amp; Skills</text>
+    <text x="30" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#64748B">MCP Servers</text>
+    <text x="30" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#64748B">Settings</text>
+
+    <rect x="148" y="48" width="248" height="194" rx="8" fill="#0F172A" />
+    <text x="166" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Appearance &amp; Permissions</text>
+    <rect x="166" y="94" width="212" height="36" rx="6" fill="#1E293B" />
+    <text x="178" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Analyze user trends and cohorts</text>
+    <rect x="166" y="140" width="212" height="36" rx="6" fill="#1E293B" />
+    <text x="178" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#94A3B8">Build a dashboard from my sheet</text>
+    <text x="166" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" fill="#F87171">× 官方设置中无语言切换项</text>
+  </g>
+
+  <!-- Center Arrow Badge -->
+  <g transform="translate(446, 135)">
+    <circle cx="14" cy="20" r="18" fill="#0284C7" />
+    <text x="14" y="25" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">→</text>
+  </g>
+
+  <!-- Right Card: Localized Simplified Chinese -->
+  <g transform="translate(480, 26)">
+    <rect x="0" y="0" width="412" height="258" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+    <rect x="16" y="14" width="208" height="22" rx="5" fill="#0284C7" fill-opacity="0.25" stroke="#38BDF8" stroke-width="1" />
+    <text x="120" y="29" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#BAE6FD">挂载后：全界面简体中文 (3,334 词)</text>
+
+    <!-- Mock Sidebar + Main -->
+    <rect x="16" y="48" width="120" height="194" rx="8" fill="#0F172A" />
+    <text x="30" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#38BDF8">新建对话</text>
+    <text x="30" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#CBD5E1">工作区</text>
+    <text x="30" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#CBD5E1">规则与技能</text>
+    <text x="30" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#CBD5E1">MCP 服务器</text>
+    <text x="30" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#CBD5E1">设置</text>
+
+    <rect x="148" y="48" width="248" height="194" rx="8" fill="#0F172A" />
+    <text x="166" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">外观与权限设置</text>
+    <rect x="166" y="94" width="212" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="178" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#E2E8F0">分析用户趋势与留存群组</text>
+    <rect x="166" y="140" width="212" height="36" rx="6" fill="#1E293B" stroke="#334155" stroke-width="1" />
+    <text x="178" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#E2E8F0">根据我的表格构建数据看板</text>
+    <text x="166" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#34D399">✓ 设置页内直接切换：简中 / 英文术语 / 英文</text>
+  </g>
+</svg>
