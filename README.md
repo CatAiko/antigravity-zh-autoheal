@@ -43,14 +43,9 @@ irm https://raw.githubusercontent.com/CatAiko/antigravity-zh-autoheal/main/antig
   <img src="./assets/readme/modes-comparison.svg" width="100%" alt="界面汉化与三档语言模式对照：支持全中文模式 zh-CN、英文术语保留模式 zh-SG 与原版英文窗口内秒切" />
 </p>
 
-安装后，可在 Antigravity 窗口内按 **`Ctrl + Alt + L`**，或打开 **设置（Settings）→ 外观（Appearance）→ 显示语言** 实时切换，无需重启软件：
+安装后，可在 Antigravity 窗口内按 **`Ctrl + Alt + L`**，或打开 **设置（Settings）→ 外观（Appearance）→ 显示语言** 在三档模式间实时切换，无需重启软件：
 
-| 语言模式 | 适用场景 | 界面表现 |
-| :--- | :--- | :--- |
-| **`简体中文 (zh-CN)`** | 默认推荐，日常全中文顺畅阅读 | 侧边栏、设置页、权限弹窗、状态栏及首页示例卡片全部汉化 |
-| **`术语保留 (zh-SG)`** | 习惯英文工程术语的开发者 | 界面主体为中文，保留 `Agent`、`Workspace`、`Rules`、`MCP`、`Terminal` 等术语原词 |
-| **`English (Default)`** | 需要核对英文原版菜单或截图 | 即刻还原 100% 官方英文界面 |
-
+- **三档模式自由切**：支持 **`简体中文 (zh-CN)`** 全界面汉化、**`术语保留 (zh-SG)`**（保留 `Agent`、`Workspace`、`Rules`、`MCP`、`Terminal` 等开发者高频英文词）以及 **`English`** 原版界面。
 - **严守翻译边界**：仅替换客户端固定 UI 标签。你的项目文件夹名、代码符号、终端输出日志以及模型名称（如 `Gemini 2.5 Pro`、`Claude`）一律原样保留。
 - **自定义词条持久保留**：个人微调词条存放在 `~/.antigravity-langpack/dict/user-patches.zh-CN.json`，每次上游词库更新后会自动重新合入。
 

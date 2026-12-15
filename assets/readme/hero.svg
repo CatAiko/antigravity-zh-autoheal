@@ -1,113 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="390" viewBox="0 0 1200 390"
-     role="img" aria-labelledby="hero-title hero-desc">
-  <title id="hero-title">Antigravity 简体中文随更自愈套件</title>
-  <desc id="hero-desc">Antigravity 简体中文随更自愈套件首图：左侧展示项目标识、一句话定位与四项工程指标（v1.1.0、0 Byte 改包、3,334+ 词条、4 道安检）；右侧制图展示客户端自动更新后，由独立 Node 看门狗补回参数、通过隔离区安检并在 120ms 首帧重新挂载中文的闭环。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%">
+  <title>Antigravity 简体中文随更自愈套件</title>
+  <rect x="4" y="4" width="1192" height="312" rx="20" fill="#F6F3EC" stroke="#DDD6C8" stroke-width="1.5"/>
 
-  <defs>
-    <marker id="dim-a" markerWidth="5" markerHeight="5" refX="1.2" refY="2.5" orient="auto" markerUnits="strokeWidth">
-      <path d="M4.5 0.6L1 2.5L4.5 4.4" fill="none" stroke="#1E4E8C" stroke-width="0.8" stroke-linecap="round"/>
-    </marker>
-    <marker id="dim-b" markerWidth="5" markerHeight="5" refX="3.8" refY="2.5" orient="auto" markerUnits="strokeWidth">
-      <path d="M0.5 0.6L4 2.5L0.5 4.4" fill="none" stroke="#1E4E8C" stroke-width="0.8" stroke-linecap="round"/>
-    </marker>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M1 1L6 4L1 7" fill="none" stroke="#1E4E8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </marker>
-  </defs>
+  <!-- Left: Brand & Core Value -->
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="84" height="84" rx="20" fill="#FFFFFF" stroke="#151514" stroke-width="2"/>
+    <text x="34" y="59" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="50" font-weight="800" fill="#151514">A</text>
+    <rect x="50" y="50" width="26" height="26" rx="6" fill="#1E4E8C"/>
+    <text x="63" y="69" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">文</text>
 
-  <!-- Paper canvas -->
-  <rect x="0.5" y="0.5" width="1199" height="389" rx="20" fill="#F6F3EC" stroke="#DDD6C8"/>
+    <text x="108" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="44" font-weight="800" fill="#151514" letter-spacing="-1">Antigravity</text>
+    <text x="108" y="84" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800" fill="#151514">简体中文随更自愈套件</text>
 
-  <!-- Crop marks -->
-  <g stroke="#8E8980" stroke-width="1" opacity="0.7">
-    <path d="M16 36H28M36 16V28"/>
-    <path d="M1184 36H1172M1164 16V28"/>
-    <path d="M16 354H28M36 374V362"/>
-    <path d="M1184 354H1172M1164 374V362"/>
-  </g>
+    <text x="0" y="142" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="500" fill="#4A4740">装一次就不用再管，客户端每次升级自动挂回中文。</text>
 
-  <!-- Running header -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1">
-    <text x="64" y="56" fill="#66625B">CatAiko / antigravity-zh-autoheal</text>
-    <text x="1136" y="56" fill="#8E8980" text-anchor="end">WINDOWS 10/11 · ZERO-PATCH · MIT</text>
-  </g>
-  <line x1="64" y1="74" x2="1136" y2="74" stroke="#151514" stroke-width="1"/>
+    <g transform="translate(0, 168)" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" fill="#1E4E8C">
+      <rect x="0" y="0" width="132" height="34" rx="8" fill="#EAE4D7"/>
+      <text x="66" y="23" text-anchor="middle">零修改官方包</text>
 
-  <!-- LEFT: Project-native drafting glyph (A + 文) -->
-  <g id="mark" transform="translate(64 108)">
-    <rect x="0" y="0" width="96" height="96" rx="14" fill="#FCFBF8" stroke="#151514" stroke-width="1.5"/>
-    <!-- Drafting dimension lines -->
-    <g stroke="#1E4E8C" stroke-width="0.9" fill="none">
-      <path d="M0 -8V-14M96 -8V-14"/>
-      <path d="M2 -11H94" marker-start="url(#dim-a)" marker-end="url(#dim-b)"/>
-      <path d="M-8 0H-14M-8 96H-14"/>
-      <path d="M-11 2V94" marker-start="url(#dim-a)" marker-end="url(#dim-b)"/>
-      <circle cx="48" cy="48" r="34" stroke-dasharray="2 2.5" opacity="0.55"/>
+      <rect x="146" y="0" width="132" height="34" rx="8" fill="#EAE4D7"/>
+      <text x="212" y="23" text-anchor="middle">升级自动自愈</text>
+
+      <rect x="292" y="0" width="132" height="34" rx="8" fill="#EAE4D7"/>
+      <text x="358" y="23" text-anchor="middle">三档语言秒切</text>
     </g>
-    <!-- Glyph A -->
-    <path d="M32 70L48 24L64 70M37 55H59" fill="none" stroke="#151514" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Badge 文 -->
-    <rect x="62" y="60" width="26" height="26" rx="6" fill="#1E4E8C"/>
-    <text x="75" y="79" text-anchor="middle" fill="#FCFBF8" font-size="16" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">文</text>
   </g>
 
-  <!-- LEFT: Title block -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
-    <text x="184" y="150" fill="#151514" font-size="54" font-weight="700" letter-spacing="-1">Antigravity</text>
-    <text x="186" y="198" fill="#151514" font-size="38" font-weight="600" letter-spacing="1.5">简体中文随更自愈套件</text>
-  </g>
+  <!-- Vertical Divider -->
+  <line x1="680" y1="52" x2="680" y2="268" stroke="#DDD6C8" stroke-width="1.5"/>
 
-  <line x1="64" y1="228" x2="628" y2="228" stroke="#DDD6C8" stroke-width="1"/>
-
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22">
-    <text x="64" y="266" fill="#151514" font-weight="500">装一次就不用再管；客户端每次自动升级，</text>
-    <text x="64" y="298" fill="#66625B">后台在窗口首帧前把简体中文无感挂回去。</text>
-  </g>
-
-  <!-- LEFT: Quiet factual strip -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
-    <text x="64" y="342" fill="#151514">v1.1.0</text>
-    <line x1="146" y1="327" x2="146" y2="346" stroke="#DDD6C8"/>
-    <text x="162" y="342" fill="#151514">0 Byte<tspan dx="6" fill="#66625B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">改官方包</tspan></text>
-    <line x1="316" y1="327" x2="316" y2="346" stroke="#DDD6C8"/>
-    <text x="332" y="342" fill="#151514">3,334+<tspan dx="6" fill="#66625B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">词条</tspan></text>
-    <line x1="454" y1="327" x2="454" y2="346" stroke="#DDD6C8"/>
-    <text x="470" y="342" fill="#151514">~120ms<tspan dx="6" fill="#66625B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16">首帧挂载</tspan></text>
-  </g>
-
-  <!-- Column rule -->
-  <line x1="664" y1="98" x2="664" y2="346" stroke="#DDD6C8" stroke-width="1"/>
-
-  <!-- RIGHT: Drafting specimen of the self-healing loop -->
-  <g id="figure">
-    <text x="696" y="114" fill="#8E8980" font-size="16" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">FIG. 1</text>
-    <text x="1136" y="114" fill="#8E8980" font-size="16" letter-spacing="1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">UPDATE → AUTO-HEAL</text>
-
-    <!-- Top trigger row -->
-    <rect x="696" y="136" width="440" height="50" rx="6" fill="#FCFBF8" stroke="#DDD6C8" stroke-width="1.25"/>
-    <circle cx="722" cy="161" r="4.5" fill="#C84B31"/>
-    <text x="740" y="167" fill="#151514" font-size="19" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">Antigravity 自动升级</text>
-    <text x="1116" y="166" text-anchor="end" fill="#8E8980" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2.35 → 2.41</text>
+  <!-- Right: Clean 3-Step Loop (No small text or clutter) -->
+  <g transform="translate(736, 46)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="396" height="58" rx="12" fill="#FFFFFF" stroke="#D5CEC0" stroke-width="1.5"/>
+    <circle cx="30" cy="29" r="6" fill="#C84B31"/>
+    <text x="52" y="36" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" fill="#151514">1. 客户端自动升级</text>
 
     <!-- Arrow 1 -->
-    <path d="M916 186V212" fill="none" stroke="#1E4E8C" stroke-width="1.5" stroke-dasharray="3 3" marker-end="url(#arrow)"/>
-    <text x="930" y="204" fill="#1E4E8C" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">detect &amp; patch</text>
+    <line x1="198" y1="58" x2="198" y2="84" stroke="#1E4E8C" stroke-width="2"/>
+    <path d="M192 78 L198 85 L204 78" fill="none" stroke="#1E4E8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Middle watchdog core -->
-    <rect x="696" y="216" width="440" height="56" rx="6" fill="#FCFBF8" stroke="#151514" stroke-width="1.5"/>
-    <rect x="714" y="231" width="26" height="26" rx="5" fill="#151514"/>
-    <text x="727" y="249" text-anchor="middle" fill="#F6F3EC" font-size="14" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">W</text>
-    <text x="752" y="250" fill="#151514" font-size="20" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">Aiko Watchdog<tspan dx="8" fill="#66625B" font-weight="400" font-size="18">· 补回参数 + 4 道安检</tspan></text>
+    <!-- Step 2 -->
+    <rect x="0" y="86" width="396" height="58" rx="12" fill="#FFFFFF" stroke="#1E4E8C" stroke-width="2"/>
+    <circle cx="30" cy="115" r="6" fill="#1E4E8C"/>
+    <text x="52" y="122" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" fill="#151514">2. 看门狗自动补回参数与词库</text>
 
     <!-- Arrow 2 -->
-    <path d="M916 272V298" fill="none" stroke="#1E4E8C" stroke-width="1.5" marker-end="url(#arrow)"/>
-    <text x="930" y="290" fill="#1E4E8C" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">CDP Runtime.evaluate</text>
+    <line x1="198" y1="144" x2="198" y2="170" stroke="#1E4E8C" stroke-width="2"/>
+    <path d="M192 164 L198 171 L204 164" fill="none" stroke="#1E4E8C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- Bottom output row -->
-    <rect x="696" y="302" width="440" height="48" rx="6" fill="#151514"/>
-    <circle cx="722" cy="326" r="4.5" fill="#2E8B57"/>
-    <text x="740" y="332" fill="#F6F3EC" font-size="19" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">窗口首帧挂载简体中文</text>
-    <text x="1116" y="331" text-anchor="end" fill="#DDD6C8" font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">zh-CN · zh-SG · EN</text>
+    <!-- Step 3 -->
+    <rect x="0" y="172" width="396" height="58" rx="12" fill="#151514"/>
+    <circle cx="30" cy="201" r="6" fill="#2E7D5B"/>
+    <text x="52" y="208" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">3. 打开窗口即刻恢复简体中文</text>
   </g>
 </svg>

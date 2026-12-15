@@ -1,91 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="390" viewBox="0 0 1200 390"
-     role="img" aria-labelledby="modes-title modes-desc">
-  <title id="modes-title">界面词条翻译与三档语言模式对照</title>
-  <desc id="modes-desc">展示 Antigravity 原生英文界面与全中文模式（zh-CN）、术语保留模式（zh-SG）的翻译对照，支持 Ctrl+Alt+L 在窗口内秒级切换。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%">
+  <title>三档语言模式直观对比</title>
+  <rect x="4" y="4" width="1192" height="252" rx="20" fill="#F6F3EC" stroke="#DDD6C8" stroke-width="1.5"/>
 
-  <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M1 1L6 4L1 7" fill="none" stroke="#1E4E8C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </marker>
-  </defs>
-
-  <!-- Paper canvas -->
-  <rect x="0.5" y="0.5" width="1199" height="389" rx="20" fill="#F6F3EC" stroke="#DDD6C8"/>
-
-  <!-- Crop marks -->
-  <g stroke="#8E8980" stroke-width="1" opacity="0.7">
-    <path d="M16 36H28M36 16V28"/>
-    <path d="M1184 36H1172M1164 16V28"/>
-    <path d="M16 354H28M36 374V362"/>
-    <path d="M1184 354H1172M1164 374V362"/>
+  <!-- Card 1: English Default -->
+  <g transform="translate(40, 32)">
+    <rect x="0" y="0" width="352" height="196" rx="14" fill="#EFECE4" stroke="#DDD6C8" stroke-width="1.5"/>
+    <text x="28" y="42" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700" fill="#7A756C">原版英文 (English)</text>
+    <line x1="28" y1="60" x2="324" y2="60" stroke="#DDD6C8" stroke-width="1"/>
+    <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#7A756C">Start Conversation</text>
+    <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#7A756C">Rules &amp; MCP Servers</text>
+    <text x="28" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#7A756C">Auto-execute Commands</text>
   </g>
 
-  <!-- Running header -->
-  <text x="64" y="56" fill="#66625B" font-size="16" letter-spacing="1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">FIG. 2<tspan dx="14" fill="#151514" letter-spacing="0" font-size="18" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">界面汉化与三档语言模式</tspan></text>
-  <text x="1136" y="56" fill="#8E8980" font-size="16" letter-spacing="1" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">CTRL+ALT+L · LIVE SWITCH</text>
-  <line x1="64" y1="74" x2="1136" y2="74" stroke="#151514" stroke-width="1"/>
-
-  <!-- Column heads -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="1" fill="#8E8980">
-    <text x="64" y="106">MODULE</text>
-    <text x="236" y="106">ENGLISH (DEFAULT)</text>
-    <text x="584" y="106" fill="#1E4E8C" font-weight="600">zh-CN 全中文模式</text>
-    <text x="884" y="106">zh-SG 术语保留模式</text>
-  </g>
-  <line x1="64" y1="122" x2="1136" y2="122" stroke="#DDD6C8"/>
-
-  <!-- Row rules -->
-  <g stroke="#DDD6C8" stroke-width="1">
-    <line x1="64" y1="180" x2="1136" y2="180"/>
-    <line x1="64" y1="238" x2="1136" y2="238"/>
-    <line x1="64" y1="296" x2="1136" y2="296"/>
-  </g>
-  <line x1="64" y1="352" x2="1136" y2="352" stroke="#151514" stroke-width="1"/>
-
-  <!-- Module column -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#66625B">
-    <text x="64" y="157">Workspace</text>
-    <text x="64" y="215">Customizations</text>
-    <text x="64" y="273">Terminal</text>
-    <text x="64" y="331">Hot Switch</text>
+  <!-- Card 2: Full Simplified Chinese -->
+  <g transform="translate(424, 32)">
+    <rect x="0" y="0" width="352" height="196" rx="14" fill="#FFFFFF" stroke="#1E4E8C" stroke-width="2"/>
+    <text x="28" y="42" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="800" fill="#1E4E8C">全中文模式 (zh-CN)</text>
+    <line x1="28" y1="60" x2="324" y2="60" stroke="#E5DFD2" stroke-width="1"/>
+    <text x="28" y="96" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#151514">开始对话 · 工作区</text>
+    <text x="28" y="134" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#151514">规则与服务配置</text>
+    <text x="28" y="172" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#151514">终端命令自动执行</text>
   </g>
 
-  <!-- Original English (struck) -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#8E8980">
-    <text x="236" y="158">Start Conversation</text>
-    <text x="236" y="216">Rules &amp; MCP Servers</text>
-    <text x="236" y="274">Auto-execute Commands</text>
-    <text x="236" y="332">Restart to apply locale</text>
-  </g>
-  <g stroke="#8E8980" stroke-width="1.2">
-    <line x1="234" y1="151" x2="404" y2="151"/>
-    <line x1="234" y1="209" x2="424" y2="209"/>
-    <line x1="234" y1="267" x2="454" y2="267"/>
-    <line x1="234" y1="325" x2="442" y2="325"/>
-  </g>
-
-  <!-- Arrows -->
-  <g fill="none" stroke="#1E4E8C" stroke-width="1.5" marker-end="url(#arrow)">
-    <path d="M500 151H548"/>
-    <path d="M500 209H548"/>
-    <path d="M500 267H548"/>
-    <path d="M500 325H548"/>
-  </g>
-
-  <!-- zh-CN Full Chinese -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" fill="#151514">
-    <text x="584" y="160">开始对话 · 工作区</text>
-    <text x="584" y="218">规则与服务配置</text>
-    <text x="584" y="276">终端命令自动执行</text>
-    <text x="584" y="334" fill="#1E4E8C">Ctrl+Alt+L 窗口内秒切</text>
-  </g>
-
-  <!-- zh-SG Dev Mode -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="21" fill="#66625B">
-    <text x="884" y="159">开始对话 · Workspace</text>
-    <text x="884" y="217">Rules 与 MCP 服务</text>
-    <text x="884" y="275">Terminal 命令自动执行</text>
-    <text x="884" y="333">免重启 · 随时退回英文</text>
+  <!-- Card 3: Developer Terms Kept -->
+  <g transform="translate(808, 32)">
+    <rect x="0" y="0" width="352" height="196" rx="14" fill="#FFFFFF" stroke="#D5CEC0" stroke-width="1.5"/>
+    <text x="28" y="42" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="800" fill="#151514">术语保留模式 (zh-SG)</text>
+    <line x1="28" y1="60" x2="324" y2="60" stroke="#E5DFD2" stroke-width="1"/>
+    <text x="28" y="96" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" fill="#3D3A35">开始对话 · Workspace</text>
+    <text x="28" y="134" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" fill="#3D3A35">Rules 与 MCP 服务</text>
+    <text x="28" y="172" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" fill="#3D3A35">Terminal 命令自动执行</text>
   </g>
 </svg>
